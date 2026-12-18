@@ -1,0 +1,29 @@
+:root {
+    --bg-color: #121212;
+    --bg-color-rgb: 18, 18, 18;
+    --bg-secondary: #1a1a1a;
+    --bg-card: rgba(var(--white-rgb), 0.05);
+    
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(var(--white-rgb), 0.6);
+    --text-dark: #000000;
+    --text-light: #ffffff;
+    --text-muted: #e0e0e0;
+    
+    --accent-gold: #D4AF37;
+    --accent-gold-rgb: 212, 175, 55;
+    --accent-dark-gold: #B8962B;
+    --accent-pink: #FFB6C1;
+    
+    --border-color: rgba(var(--white-rgb), 0.1);
+    
+    --shadow-rgb: 0, 0, 0;
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 247, 200, 115;
+    --lightbox-bg: rgba(10, 11, 14, 0.95);
+    --btn-disabled-color: #1a1c22;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}

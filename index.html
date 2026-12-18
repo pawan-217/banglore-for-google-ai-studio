@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Balloon & Event Decoration Services | Book Now</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Make every moment special with our premium balloon decoration services for birthdays, anniversaries, corporate events, and more.">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    
+    <meta property="og:title" content="Premium Balloon & Event Decoration Services | Book Now">
+    <meta property="og:description" content="Make every moment special with our premium balloon decoration services for birthdays, anniversaries, corporate events, and more.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    
+    <meta property="twitter:title" content="Premium Balloon & Event Decoration Services | Book Now">
+    <meta property="twitter:description" content="Make every moment special with our premium balloon decoration services for birthdays, anniversaries, corporate events, and more.">
+    
+    <!-- Favicon -->
+    <link rel="icon" sizes="any">
+    <link rel="icon" type="image/png">
+    <link rel="apple-touch-icon">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- CSS -->
+    <!-- Theme Configuration -->
+    <script src="js/config.js"></script>
+    <script>
+        const themeToLoad = (typeof config !== 'undefined' && config.theme) ? config.theme : 'dark';
+        document.write('<link rel="stylesheet" href="css/' + themeToLoad + '.css">');
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <!-- Local Business Schema (JSON-LD) -->
+    
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo-area"><span class="b-name"></span></a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="#why-choose-us">Why Choose Us</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <a href="#contact" class="btn btn-primary">Book Now</a>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero animate-fade-in">
+        <div class="hero-bg">
+            <img src="" alt="Hero Background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Make Every Moment Special</span>
+                <h1 class="hero-title">We Decorate Your <br><span>Happiness</span></h1>
+                <p class="hero-desc">Premium balloon decoration for every occasion you celebrate.</p>
+                <div class="hero-actions">
+                    <select id="city-selector" class="city-dropdown"></select>
+                    
+            <a href="#contact" class="btn btn-primary">Book Now</a>
+                    <a href="gallery.html" class="btn btn-outline play-btn">View Gallery <span class="play-icon"><i data-lucide="play" width="14" height="14"></i></span></a>
+                </div>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i data-lucide="sparkles" class="text-gold"></i>
+                        <span>Creative Designs</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i data-lucide="award" class="text-gold"></i>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i data-lucide="clock" class="text-gold"></i>
+                        <span>On-Time Setup</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding text-center">
+        <div class="container">
+            <span class="section-subtitle">Our Services</span>
+            <h2 class="section-title">Decorations For Every Occasion</h2>
+            
+            <div class="services-grid" id="services-grid-container">
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding text-center">
+        <div class="container">
+            <span class="section-subtitle">Our Recent Decorations</span>
+            <h2 class="section-title">A Glimpse Of Our Work</h2>
+            
+            <div class="gallery-grid">
+                <!-- Dynamically loaded by js/main.js -->
+            </div>
+            
+            <a href="gallery.html" class="btn btn-outline">View Full Gallery &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="why-choose-us" class="section-padding">
+        <div class="container text-center">
+            <span class="section-subtitle">Why Choose Us</span>
+            <h2 class="section-title">Because Your Moments Deserve The Best</h2>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="palette" width="24" height="24"></i></div>
+                    <h3>Custom Decoration Designs</h3>
+                    <p>Creative & personalized decoration ideas for every event.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="clock" width="24" height="24"></i></div>
+                    <h3>On-Time Setup</h3>
+                    <p>We value your time & provide punctual, on-time setup.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="gem" width="24" height="24"></i></div>
+                    <h3>Premium Quality Materials</h3>
+                    <p>High-quality balloons & materials we always use.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="tag" width="24" height="24"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Get the best decorations that fit within your budget.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="heart-handshake" width="24" height="24"></i></div>
+                    <h3>Friendly Customer Support</h3>
+                    <p>We're here to help you at every step of your event planning.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i data-lucide="map-pin" width="24" height="24"></i></div>
+                    <h3>Service at Your Location</h3>
+                    <p>We travel to your venue to provide hassle-free decoration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">How many days in advance should I book? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We recommend booking at least 1-2 weeks in advance to ensure availability and proper planning for your decoration. However, we also try to accommodate last-minute requests.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you provide decoration services in my area? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide decoration services across the city and surrounding areas. Please contact us with your venue location to confirm service availability.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I customize balloon colors and themes? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We offer fully customizable decoration packages. You can choose your preferred balloon colors, themes, and personalized elements.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer budget-friendly packages? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Yes, we have a variety of decoration packages designed to fit different budgets without compromising on quality or elegance.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How long does decoration setup take? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Setup time usually ranges from 1 to 3 hours depending on the complexity and scale of the decoration design.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I book for the same day? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>We do accept same-day bookings based on team availability and our current schedule. Please call us directly for urgent requests.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you decorate offices and corporate events? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide professional balloon decorations for corporate events, office parties, store launches, and brand activations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How do I contact you for a quotation? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">
+                        <p>You can reach out to us via phone, WhatsApp, or by filling out the contact form on our website to get a customized quotation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <span class="section-subtitle" style="justify-content: flex-start;">Let's Connect</span>
+                    <h2>Let's Plan Your Perfect Celebration</h2>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i data-lucide="phone"></i></div>
+                            <div>
+                                <span>Phone Number</span>
+                                <a href="#" class="b-phone"></a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i data-lucide="message-circle"></i></div>
+                            <div>
+                                <span>WhatsApp Number</span>
+                                <a href="#" class="b-whatsapp"></a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span>Email Address</span>
+                                <a href="#" class="b-email"></a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <span>Business Address</span>
+                                <a href="#" class="b-address" target="_blank"></a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <span>Business Hours</span>
+                                <p class="b-hours" style="margin: 0;"></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <a href="#" class="btn btn-primary b-phone-href">
+                            <i data-lucide="phone" width="20" height="20"></i> Call Now
+                        </a>
+                        <a href="#" class="btn btn-outline b-whatsapp-href">
+                            <i data-lucide="message-circle" width="20" height="20"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="b-name" style="margin-bottom: 20px; font-size: 20px; font-family: var(--font-heading);"></div>
+                    <p class="b-tagline"></p>
+                    <div class="social-links"></div>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links" id="footer-quick-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="#why-choose-us">Why Choose Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Our Services</h4>
+                    <ul class="footer-links" id="footer-services-list">
+                    </ul>
+                </div>
+                
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i data-lucide="phone" width="16"></i>
+                            <span class="b-phone"></span>
+                        </li>
+                        <li>
+                            <i data-lucide="mail" width="16"></i>
+                            <span class="b-email"></span>
+                        </li>
+                        <li>
+                            <i data-lucide="map-pin" width="16"></i>
+                            <span class="b-address"></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span class="b-copyright"></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <!-- Mobile Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="#" class="action-btn call-action" id="mobile-call-btn"><i data-lucide="phone"></i> Call</a>
+        <a href="#" class="action-btn whatsapp-action" id="mobile-wa-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a>
+        <a href="#" class="action-btn book-action" id="mobile-book-btn"><i data-lucide="calendar"></i> Book Now</a>
+    </div>
+</body>
+</html>

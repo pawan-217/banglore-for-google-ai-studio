@@ -1,0 +1,138 @@
+:root {
+    --bg-color: #F8FAFC; /* Cool White */
+    --bg-color-rgb: 248, 250, 252;
+    --bg-secondary: #F1F5F9; /* Very Light Blue Gray */
+    --bg-card: #FFFFFF;
+    
+    --text-primary: #334155; /* Dark Slate Gray */
+    --text-secondary: #64748B; /* Medium Gray */
+    --text-dark: #0F172A; /* Deep Navy */
+    --text-light: #FFFFFF;
+    --text-muted: #94A3B8;
+    
+    --accent-gold: #1E3A8A; /* Corporate Blue */
+    --accent-gold-rgb: 30, 58, 138;
+    --accent-dark-gold: #172554; /* Slightly darker Corporate Blue */
+    --accent-pink: #3B82F6; /* Steel Blue for links/accents */
+    
+    --border-color: rgba(30, 58, 138, 0.15); /* Subtle cool borders */
+    
+    --shadow-rgb: 15, 23, 42; 
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 30, 58, 138;
+    --lightbox-bg: rgba(248, 250, 252, 0.95);
+    --btn-disabled-color: #CBD5E1;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Alternate section backgrounds for visual flow */
+section:nth-of-type(odd) {
+    background-color: var(--bg-color);
+}
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary);
+}
+#why-choose-us {
+    background-color: #E2E8F0; /* Soft Steel Tint */
+}
+#contact {
+    background-color: var(--bg-secondary);
+}
+
+/* 2. Text styling */
+h1, h2, h3, h4, h5, h6, .section-title, .hero-title, .feature-item h3, .faq-question {
+    color: var(--text-dark);
+}
+.section-subtitle {
+    color: var(--text-secondary);
+}
+.section-subtitle::before, .section-subtitle::after {
+    background-color: var(--text-secondary);
+}
+.contact-method div p {
+    color: var(--text-primary);
+}
+
+/* 3. Hero Background Depth */
+.hero {
+    background: radial-gradient(circle at center 30%, #FFFFFF 0%, #F1F5F9 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, #FFFFFF 0%, #F1F5F9 100%);
+}
+.hero-overlay {
+    background: linear-gradient(to right, rgba(248, 250, 252, 0.95) 0%, rgba(248, 250, 252, 0.6) 50%, transparent 100%);
+}
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, #F1F5F9 0%, rgba(248, 250, 252, 0.8) 40%, rgba(248, 250, 252, 0.3) 100%);
+}
+
+/* 4. Navigation visual separation */
+.header {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 5. Card Design (Cool borders & professional shadows) */
+.contact-card, .contact-method {
+    background-color: var(--bg-card);
+}
+.service-card, .feature-item, .faq-item, .contact-method, .contact-card {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover, .feature-item:hover, .faq-item:hover, .contact-method:hover {
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+    border-color: var(--accent-gold);
+}
+/* specific hover lifts */
+.service-card:hover, .feature-item:hover {
+    transform: translateY(-6px);
+}
+.contact-method:hover {
+    transform: translateY(-3px);
+}
+
+/* 6. Buttons */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    background-color: var(--accent-gold);
+    color: var(--text-light);
+    border-color: var(--accent-gold);
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+}
+.btn-solid:hover {
+    background-color: var(--accent-dark-gold);
+    color: var(--text-light);
+    border-color: var(--accent-dark-gold);
+    box-shadow: 0 6px 16px rgba(30, 58, 138, 0.3);
+}
+
+/* 7. Deep Corporate Navy Footer */
+.footer {
+    background-color: #0B1120; /* Deep Corporate Navy */
+    --border-color: rgba(255, 255, 255, 0.1);
+    border-top: none;
+    
+    --footer-heading: #FFFFFF;
+    --footer-text: #E2E8F0; /* Light gray */
+    --footer-link: #60A5FA; /* Lighter theme-colored links (Steel Blue light) */
+    --footer-link-hover: #93C5FD; /* Brighten links */
+    
+    --footer-brand: #FFFFFF; /* Highest contrast for business name */
+    --footer-tagline: #CBD5E1; /* Clearly readable */
+    --footer-icon: #60A5FA;
+    --footer-icon-border: rgba(96, 165, 250, 0.3);
+    --footer-icon-hover-border: #93C5FD;
+    --footer-icon-hover-color: #0B1120;
+    --footer-icon-hover-bg: #93C5FD;
+}

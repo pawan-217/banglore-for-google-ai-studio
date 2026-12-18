@@ -1,0 +1,138 @@
+:root {
+    --bg-color: #FCFAF5; /* Soft Champagne White */
+    --bg-color-rgb: 252, 250, 245;
+    --bg-secondary: #F7F4EB; /* Warm Ivory */
+    --bg-card: #FFFFFF;
+    
+    --text-primary: #4A4A4A; /* Warm Dark Gray */
+    --text-secondary: #706F6D;
+    --text-dark: #222222; /* Deep Charcoal */
+    --text-light: #FFFFFF;
+    --text-muted: #9E9C99;
+    
+    --accent-gold: #C5A059; /* Champagne Gold */
+    --accent-gold-rgb: 197, 160, 89;
+    --accent-dark-gold: #8C6A36; /* Deep Bronze */
+    --accent-pink: #D4B872; /* Soft Gold */
+    
+    --border-color: rgba(197, 160, 89, 0.2); /* Soft champagne borders */
+    
+    --shadow-rgb: 34, 34, 34; /* Subtle dark shadow base */
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 197, 160, 89;
+    --lightbox-bg: rgba(252, 250, 245, 0.95);
+    --btn-disabled-color: #E2DFD8;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Alternate section backgrounds for visual flow */
+section:nth-of-type(odd) {
+    background-color: var(--bg-color); /* Champagne White */
+}
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary); /* Warm Ivory */
+}
+#why-choose-us {
+    background-color: #F0EAE0; /* Light Beige Gold */
+}
+#contact {
+    background-color: var(--bg-color); /* Champagne White */
+}
+
+/* 2. Text styling */
+h1, h2, h3, h4, h5, h6, .section-title, .hero-title, .feature-item h3, .faq-question {
+    color: var(--text-dark);
+}
+.section-subtitle {
+    color: var(--text-secondary);
+}
+.section-subtitle::before, .section-subtitle::after {
+    background-color: var(--text-secondary);
+}
+.contact-method div p {
+    color: var(--text-primary);
+}
+
+/* 3. Hero Background Depth */
+.hero {
+    background: radial-gradient(circle at center 30%, #FFFFFF 0%, #FCFAF5 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, #FFFFFF 0%, #FCFAF5 100%);
+}
+.hero-overlay {
+    background: linear-gradient(to right, rgba(252, 250, 245, 0.95) 0%, rgba(252, 250, 245, 0.6) 50%, transparent 100%);
+}
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, #FCFAF5 0%, rgba(252, 250, 245, 0.8) 40%, rgba(252, 250, 245, 0.3) 100%);
+}
+
+/* 4. Navigation visual separation */
+.header {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 24px rgba(34, 34, 34, 0.04);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 5. Card Design (Champagne borders & premium shadows) */
+.contact-card, .contact-method {
+    background-color: var(--bg-card);
+}
+.service-card, .feature-item, .faq-item, .contact-method, .contact-card {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 24px rgba(34, 34, 34, 0.03);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover, .feature-item:hover, .faq-item:hover, .contact-method:hover {
+    box-shadow: 0 16px 40px rgba(34, 34, 34, 0.08);
+    border-color: var(--accent-gold);
+}
+/* specific hover lifts */
+.service-card:hover, .feature-item:hover {
+    transform: translateY(-6px);
+}
+.contact-method:hover {
+    transform: translateY(-3px);
+}
+
+/* 6. Buttons */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    background-color: var(--accent-gold); /* Champagne Gold */
+    color: var(--text-light);
+    border-color: var(--accent-gold);
+    box-shadow: 0 4px 12px rgba(197, 160, 89, 0.15);
+}
+.btn-solid:hover {
+    background-color: var(--accent-dark-gold); /* Deep Bronze */
+    color: var(--text-light);
+    border-color: var(--accent-dark-gold);
+    box-shadow: 0 6px 16px rgba(197, 160, 89, 0.25);
+}
+
+/* 7. Deep Charcoal Footer */
+.footer {
+    background-color: #1A1A1A; /* Deep Charcoal */
+    --border-color: rgba(255, 255, 255, 0.1);
+    border-top: none;
+    
+    --footer-heading: #FFFFFF;
+    --footer-text: #D6D6D6;
+    --footer-link: #C5A059; /* Champagne Gold */
+    --footer-link-hover: #E8D399;
+    
+    --footer-brand: #FFFFFF; /* Highest contrast */
+    --footer-tagline: #B3B3B3;
+    --footer-icon: #C5A059;
+    --footer-icon-border: rgba(197, 160, 89, 0.3);
+    --footer-icon-hover-border: #E8D399;
+    --footer-icon-hover-color: #1A1A1A;
+    --footer-icon-hover-bg: #E8D399;
+}

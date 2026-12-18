@@ -1,0 +1,140 @@
+:root {
+    --bg-color: #FAF6F0; /* Warm Cream */
+    --bg-color-rgb: 250, 246, 240;
+    --bg-secondary: #F4EFE6; /* Soft Beige */
+    --bg-card: #FFFFFF; /* Pure White for contrast */
+    
+    --text-primary: #5D4037; /* Dark Warm Gray / Brown */
+    --text-secondary: #795548; /* Medium Warm Brown */
+    --text-dark: #3E2723; /* Deep Chocolate Brown */
+    --text-light: #FFFFFF;
+    --text-muted: #A1887F;
+    
+    --accent-gold: #D84315; /* Warm Terracotta / Burnt Orange */
+    --accent-gold-rgb: 216, 67, 21;
+    --accent-dark-gold: #BF360C; /* Deeper Terracotta */
+    --accent-pink: #FF7043; /* Lighter highlight */
+    
+    --border-color: rgba(141, 110, 99, 0.2); /* Warm earthy border */
+    
+    --shadow-rgb: 93, 64, 55; /* Warm brown shadow */
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 216, 67, 21;
+    --lightbox-bg: rgba(250, 246, 240, 0.95);
+    --btn-disabled-color: #D7CCC8;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Alternate section backgrounds for visual flow */
+section:nth-of-type(odd) {
+    background-color: var(--bg-color); /* Cream */
+}
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary); /* Soft Beige */
+}
+#why-choose-us {
+    background-color: #EFE8DD; /* Warm Sand */
+}
+#contact {
+    background-color: var(--bg-secondary);
+}
+
+/* 2. Text styling */
+h1, h2, h3, h4, h5, h6, .section-title, .hero-title, .feature-item h3, .faq-question {
+    color: var(--text-dark);
+}
+.section-subtitle {
+    color: var(--text-secondary);
+}
+.section-subtitle::before, .section-subtitle::after {
+    background-color: var(--text-secondary);
+}
+.contact-method div p {
+    color: var(--text-primary);
+}
+
+/* 3. Hero Background Depth */
+.hero {
+    background: radial-gradient(circle at center 30%, #FFFFFF 0%, #F4EFE6 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, #FFFFFF 0%, #F4EFE6 100%);
+}
+.hero-overlay {
+    background: linear-gradient(to right, rgba(250, 246, 240, 0.95) 0%, rgba(250, 246, 240, 0.6) 50%, transparent 100%);
+}
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, #F4EFE6 0%, rgba(250, 246, 240, 0.8) 40%, rgba(250, 246, 240, 0.3) 100%);
+}
+
+/* 4. Navigation visual separation */
+.header {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 24px rgba(93, 64, 55, 0.08);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 5. Card Design (Warm earthy borders & shadows) */
+.contact-card, .contact-method {
+    background-color: var(--bg-card);
+}
+.service-card, .feature-item, .faq-item, .contact-method, .contact-card {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 24px rgba(93, 64, 55, 0.06);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover, .feature-item:hover, .faq-item:hover, .contact-method:hover {
+    box-shadow: 0 16px 40px rgba(93, 64, 55, 0.12);
+    border-color: var(--accent-gold);
+}
+/* specific hover lifts */
+.service-card:hover, .feature-item:hover {
+    transform: translateY(-6px);
+}
+.contact-method:hover {
+    transform: translateY(-3px);
+}
+
+/* 6. Buttons */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    background-color: var(--accent-gold);
+    color: var(--text-light);
+    border-color: var(--accent-gold);
+    box-shadow: 0 4px 12px rgba(216, 67, 21, 0.2);
+}
+.btn-solid:hover {
+    background-color: var(--accent-dark-gold);
+    color: var(--text-light);
+    border-color: var(--accent-dark-gold);
+    box-shadow: 0 6px 16px rgba(216, 67, 21, 0.3);
+}
+
+/* 7. Deep Espresso Footer */
+.footer {
+    background-color: #271814; /* Deep Espresso Brown */
+    --text-primary: #FAF6F0; /* Warm off-white */
+    --text-secondary: #D7CCC8;
+    --border-color: rgba(255, 255, 255, 0.12);
+    border-top: none;
+    
+    --footer-heading: #FFFFFF;
+    --footer-text: #FAF6F0;
+    --footer-link: #FF7043;
+    --footer-link-hover: #D84315;
+    
+    --footer-brand: #FF7043; /* Strongest theme color */
+    --footer-tagline: #D7CCC8;
+    --footer-icon: #FF7043;
+    --footer-icon-border: rgba(255, 112, 67, 0.3);
+    --footer-icon-hover-border: #FF7043;
+    --footer-icon-hover-color: #271814;
+    --footer-icon-hover-bg: #FF7043;
+}

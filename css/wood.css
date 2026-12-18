@@ -1,0 +1,75 @@
+:root {
+    --bg-color: #F6EFE7;
+    --bg-color-rgb: 246, 239, 231;
+    --bg-secondary: #EBE1D5;
+    --bg-card: #FCFAF6;
+    
+    --text-primary: #463426;
+    --text-secondary: rgba(70, 52, 38, 0.75);
+    --text-dark: #2A1D15;
+    --text-light: #FCFAF6;
+    --text-muted: #937A65;
+    
+    --accent-gold: #8E5C31;
+    --accent-gold-rgb: 142, 92, 49;
+    --accent-dark-gold: #684121;
+    --accent-pink: #A47246;
+    
+    --border-color: rgba(70, 52, 38, 0.2);
+    
+    --shadow-rgb: 90, 60, 40;
+    --white-rgb: 252, 250, 246;
+    
+    --pulse-color-rgb: 142, 92, 49;
+    --lightbox-bg: rgba(246, 239, 231, 0.95);
+    --btn-disabled-color: #D5C7BA;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Alternate section backgrounds */
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary);
+}
+
+/* Ensure contact card contrasts against the alternate section background */
+.contact-card {
+    background-color: var(--bg-card);
+}
+.contact-method {
+    background-color: var(--bg-color);
+}
+
+/* 2. Hero Background Depth */
+.hero {
+    background: radial-gradient(circle at center 40%, var(--bg-color) 0%, var(--bg-secondary) 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, var(--bg-color) 0%, var(--bg-secondary) 100%);
+}
+
+.hero-overlay {
+    background: linear-gradient(to right, var(--bg-color) 0%, rgba(var(--bg-color-rgb), 0.75) 45%, transparent 100%);
+}
+
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, var(--bg-secondary) 0%, rgba(var(--bg-color-rgb), 0.6) 50%, rgba(var(--bg-color-rgb), 0.3) 100%);
+}
+
+/* 3. Navigation visual separation */
+.header {
+    background-color: rgba(var(--bg-color-rgb), 0.97);
+    box-shadow: 0 4px 20px rgba(var(--shadow-rgb), 0.06);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 4. Premium Hover States (Contrast Fix) */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    color: var(--text-light);
+}

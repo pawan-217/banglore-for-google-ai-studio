@@ -1,0 +1,140 @@
+:root {
+    --bg-color: #ECF4FE; /* Stronger Soft Blue White */
+    --bg-color-rgb: 236, 244, 254;
+    --bg-secondary: #DDEAFB; /* Stronger Light Blue Tint */
+    --bg-card: #FFFFFF;
+    
+    --text-primary: #475569;
+    --text-secondary: #64748B;
+    --text-dark: #1E293B;
+    --text-light: #FFFFFF;
+    --text-muted: #94A3B8;
+    
+    --accent-gold: #0284C7; 
+    --accent-gold-rgb: 2, 132, 199;
+    --accent-dark-gold: #0369A1; 
+    --accent-pink: #38BDF8; /* Sky 400 for dark background contrast */
+    
+    --border-color: rgba(2, 132, 199, 0.22); /* Stronger border */
+    
+    --shadow-rgb: 15, 23, 42; 
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 2, 132, 199;
+    --lightbox-bg: rgba(236, 244, 254, 0.95);
+    --btn-disabled-color: #CBD5E1;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Alternate section backgrounds for visual flow */
+section:nth-of-type(odd) {
+    background-color: var(--bg-color);
+}
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary);
+}
+#why-choose-us {
+    background-color: #CFE2F8; /* Deeper Soft Medical Blue Tint */
+}
+#contact {
+    background-color: var(--bg-secondary);
+}
+
+/* 2. Text styling */
+h1, h2, h3, h4, h5, h6, .section-title, .hero-title, .feature-item h3, .faq-question {
+    color: var(--text-dark);
+}
+.section-subtitle {
+    color: var(--text-secondary);
+}
+.section-subtitle::before, .section-subtitle::after {
+    background-color: var(--text-secondary);
+}
+.contact-method div p {
+    color: var(--text-primary);
+}
+
+/* 3. Hero Background Depth */
+.hero {
+    background: radial-gradient(circle at center 30%, #FFFFFF 0%, #CFE2F8 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, #FFFFFF 0%, #CFE2F8 100%);
+}
+.hero-overlay {
+    background: linear-gradient(to right, rgba(236, 244, 254, 0.95) 0%, rgba(236, 244, 254, 0.6) 50%, transparent 100%);
+}
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, #CFE2F8 0%, rgba(236, 244, 254, 0.8) 40%, rgba(236, 244, 254, 0.3) 100%);
+}
+
+/* 4. Navigation visual separation */
+.header {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 24px rgba(2, 132, 199, 0.12);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 5. Card Design (Stronger borders & shadows) */
+.contact-card, .contact-method {
+    background-color: var(--bg-card);
+}
+.service-card, .feature-item, .faq-item, .contact-method, .contact-card {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 24px rgba(2, 132, 199, 0.08);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover, .feature-item:hover, .faq-item:hover, .contact-method:hover {
+    box-shadow: 0 16px 40px rgba(2, 132, 199, 0.15);
+    border-color: var(--accent-gold);
+}
+/* specific hover lifts */
+.service-card:hover, .feature-item:hover {
+    transform: translateY(-6px);
+}
+.contact-method:hover {
+    transform: translateY(-3px);
+}
+
+/* 6. Buttons */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    background-color: var(--accent-gold);
+    color: var(--text-light);
+    border-color: var(--accent-gold);
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2);
+}
+.btn-solid:hover {
+    background-color: var(--accent-dark-gold);
+    color: var(--text-light);
+    border-color: var(--accent-dark-gold);
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.3);
+}
+
+/* 7. Light Footer */
+.footer {
+    background-color: var(--bg-secondary);
+    --text-primary: #1E293B; /* Dark Slate Blue */
+    --text-secondary: #475569;
+    --border-color: rgba(2, 132, 199, 0.22);
+    border-top: 1px solid var(--border-color);
+    
+    --footer-heading: #0F172A; /* Deep Navy Blue */
+    --footer-text: #1E293B;
+    --footer-link: #0284C7;
+    --footer-link-hover: #0369A1; /* Slightly darker */
+    
+    --footer-brand: #0369A1;
+    --footer-tagline: #1E293B;
+    --footer-icon: #0284C7;
+    --footer-icon-border: rgba(2, 132, 199, 0.3);
+    --footer-icon-hover-border: #0369A1;
+    --footer-icon-hover-color: #FFFFFF;
+    --footer-icon-hover-bg: #0369A1;
+}

@@ -1,0 +1,160 @@
+:root {
+    --bg-color: #F0F9FF; /* Very Soft Blue White */
+    --bg-color-rgb: 240, 249, 255;
+    --bg-secondary: #FFFBF0; /* Warm Cream */
+    --bg-card: #FFFFFF;
+    
+    --text-primary: #4B5563; /* Dark Gray */
+    --text-secondary: #6B7280;
+    --text-dark: #1E3A8A; /* Deep Navy */
+    --text-light: #FFFFFF;
+    --text-muted: #9CA3AF;
+    
+    --accent-gold: #38BDF8; /* Sky Blue */
+    --accent-gold-rgb: 56, 189, 248;
+    --accent-dark-gold: #0EA5E9; /* Slightly deeper Sky Blue */
+    --accent-pink: #FB923C; /* Coral Orange */
+    
+    --border-color: rgba(56, 189, 248, 0.2); /* Soft colorful borders */
+    
+    --shadow-rgb: 56, 189, 248; /* Colorful shadow base */
+    --white-rgb: 255, 255, 255;
+    
+    --pulse-color-rgb: 56, 189, 248;
+    --lightbox-bg: rgba(240, 249, 255, 0.95);
+    --btn-disabled-color: #E5E7EB;
+    
+    --whatsapp-color: #25D366;
+    --whatsapp-color-rgb: 37, 211, 102;
+}
+
+/* Theme-specific visual refinements */
+
+/* 1. Playful Section Backgrounds */
+section:nth-of-type(odd) {
+    background-color: var(--bg-color); /* Soft Sky Blue White */
+}
+section:nth-of-type(even) {
+    background-color: var(--bg-secondary); /* Warm Cream */
+}
+#gallery {
+    background-color: #FEFCE8; /* Very Light Yellow */
+}
+#why-choose-us {
+    background-color: #F0FDF4; /* Soft Mint */
+}
+#faq {
+    background-color: var(--bg-color); /* Soft Sky Blue White */
+}
+#contact {
+    background-color: var(--bg-secondary); /* Warm Cream */
+}
+
+/* 2. Text styling */
+h1, h2, h3, h4, h5, h6, .section-title, .hero-title, .feature-item h3, .faq-question {
+    color: var(--text-dark);
+}
+.section-subtitle {
+    color: var(--text-secondary);
+}
+.section-subtitle::before, .section-subtitle::after {
+    background-color: var(--accent-pink); /* Coral Orange accents */
+}
+.contact-method div p {
+    color: var(--text-primary);
+}
+
+/* 3. Hero Background (Cheerful multi-tone gradient) */
+.hero {
+    background: radial-gradient(circle at top left, #FEFCE8 0%, #F0FDF4 30%, #F0F9FF 70%, #FFFBF0 100%);
+}
+.page-hero {
+    background: radial-gradient(circle at center, #FEFCE8 0%, #F0FDF4 40%, #F0F9FF 100%);
+}
+.hero-overlay {
+    background: linear-gradient(to right, rgba(240, 249, 255, 0.9) 0%, rgba(240, 249, 255, 0.5) 50%, transparent 100%);
+}
+.page-hero .hero-overlay {
+    background: linear-gradient(to top, rgba(240, 249, 255, 0.95) 0%, rgba(240, 249, 255, 0.6) 40%, rgba(240, 249, 255, 0.2) 100%);
+}
+
+/* 4. Navigation visual separation */
+.header {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 4px 24px rgba(56, 189, 248, 0.08);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 5. Card Design (Soft colorful borders & rounded friendly appearance) */
+.contact-card, .contact-method {
+    background-color: var(--bg-card);
+}
+.service-card, .feature-item, .faq-item, .contact-method, .contact-card {
+    border: 2px solid rgba(56, 189, 248, 0.15); /* Slightly thicker soft border */
+    border-radius: 20px; /* Rounded friendly appearance */
+    box-shadow: 0 8px 24px rgba(56, 189, 248, 0.08);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover, .feature-item:hover, .faq-item:hover, .contact-method:hover {
+    box-shadow: 0 16px 40px rgba(56, 189, 248, 0.15);
+    border-color: #38BDF8; /* Sky Blue */
+}
+/* specific hover lifts */
+.service-card:hover, .feature-item:hover {
+    transform: translateY(-8px);
+}
+.contact-method:hover {
+    transform: translateY(-4px);
+}
+
+/* 6. Buttons */
+.btn-primary:hover {
+    color: var(--text-light);
+}
+.btn-solid {
+    background-color: var(--accent-gold); /* Sky Blue */
+    color: var(--text-light);
+    border-color: var(--accent-gold);
+    border-radius: 30px; /* Extra rounded buttons */
+    box-shadow: 0 6px 16px rgba(56, 189, 248, 0.25);
+    transition: all 0.3s ease;
+}
+.btn-solid:hover {
+    background-color: var(--accent-dark-gold); /* Deeper Sky Blue */
+    color: var(--text-light);
+    border-color: var(--accent-dark-gold);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.35);
+    transform: translateY(-2px);
+}
+.btn-outline {
+    border-color: var(--accent-pink); /* Coral Orange */
+    color: var(--accent-pink);
+    border-radius: 30px;
+}
+.btn-outline:hover {
+    background-color: var(--accent-pink);
+    color: #FFFFFF;
+    border-color: var(--accent-pink);
+    box-shadow: 0 8px 20px rgba(251, 146, 60, 0.35);
+    transform: translateY(-2px);
+}
+
+/* 7. Deep Friendly Blue Footer */
+.footer {
+    background-color: #1E40AF; /* Deep Friendly Blue */
+    --border-color: rgba(255, 255, 255, 0.15);
+    border-top: none;
+    
+    --footer-heading: #FFFFFF;
+    --footer-text: #E0F2FE; /* Very Soft Blue */
+    --footer-link: #FDE047; /* Sunny Yellow */
+    --footer-link-hover: #FEF08A;
+    
+    --footer-brand: #FFFFFF; /* Highest contrast */
+    --footer-tagline: #BAE6FD;
+    --footer-icon: #FDE047; /* Sunny Yellow */
+    --footer-icon-border: rgba(253, 224, 71, 0.3);
+    --footer-icon-hover-border: #FEF08A;
+    --footer-icon-hover-color: #1E40AF;
+    --footer-icon-hover-bg: #FEF08A;
+}
